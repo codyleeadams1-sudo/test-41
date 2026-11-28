@@ -1,0 +1,81 @@
+{
+  "entity.penguin.ambient": {
+    "sounds": [
+      "penguinmod:entity/penguin/ambient1",
+      "penguinmod:entity/penguin/ambient2",
+      "penguinmod:entity/penguin/ambient3",
+      "penguinmod:entity/penguin/ambient4"
+    ]
+  },
+  "entity.penguin.ambient_baby": {
+    "sounds": [
+      "penguinmod:entity/penguin/baby1",
+      "penguinmod:entity/penguin/baby2"
+    ]
+  },
+  "entity.penguin.hurt": {
+    "sounds": [
+      "penguinmod:entity/penguin/hurt1",
+      "penguinmod:entity/penguin/hurt2"
+    ]
+  },
+  "entity.penguin.death": {
+    "sounds": [
+      "penguinmod:entity/penguin/death"
+    ]
+  },
+  "entity.penguin.step": {
+    "sounds": [
+      {
+        "name": "penguinmod:entity/penguin/step1",
+        "volume": 1.0
+      },
+      {
+        "name": "penguinmod:entity/penguin/step2",
+        "volume": 1.0
+      },
+      {
+        "name": "penguinmod:entity/penguin/step3",
+        "volume": 1.0
+      }
+    ]
+  },
+  "entity.penguin.chirp": {
+    "sounds": [
+      "penguinmod:entity/penguin/chirp1",
+      "penguinmod:entity/penguin/chirp2",
+      "penguinmod:entity/penguin/chirp3",
+      "penguinmod:entity/penguin/chirp4"
+    ]
+  },
+  "entity.penguin.bubble": {
+    "sounds": [
+      "penguinmod:entity/penguin/bubble1",
+      "penguinmod:entity/penguin/bubble2",
+      "penguinmod:entity/penguin/bubble3"
+    ]
+  },
+  "entity.penguin.snore": {
+    "sounds": [
+      "penguinmod:entity/penguin/snore1",
+      "penguinmod:entity/penguin/snore2"
+    ]
+  },
+  "entity.penguin.flap": {
+    "sounds": [
+      "penguinmod:entity/penguin/flap1",
+      "penguinmod:entity/penguin/flap2"
+    ]
+  },
+  "entity.penguin.slide": {
+    "sounds": [
+      "penguinmod:entity/penguin/slide1",
+      "penguinmod:entity/penguin/slide2"
+    ]
+  },
+  "entity.penguin.yawn": {
+    "sounds": [
+      "penguinmod:entity/penguin/yawn1"
+    ]
+  }
+}
